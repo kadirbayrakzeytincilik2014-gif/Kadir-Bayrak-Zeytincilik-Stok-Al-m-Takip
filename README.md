@@ -1,0 +1,1 @@
+# Kadir-Bayrak-Zeytincilik-Stok-Al-m-Takip
